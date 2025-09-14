@@ -1,0 +1,11 @@
+openai
+langchain
+langchain_community
+langchain_text_splitters
+langchain_google_community
+faiss-cpu
+sentence-transformers
+pandas
+tqdm
+pypdf
+google-generativeai
