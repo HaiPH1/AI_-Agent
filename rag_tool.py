@@ -45,7 +45,7 @@ def kb_search(query: str, kb_name='', topk: int = 10):
         return general_search(query)
 
 
-GG_API_KEY = "AIzaSyC3KNk-ajZHdZ1u9paTN7uqF4KF3Qvb7kg"
+GG_API_KEY = "nonono"
 GG_CSE_ID = "e76ca565784734740"
 TOPK = 10
 gsearch = GoogleSearchAPIWrapper(

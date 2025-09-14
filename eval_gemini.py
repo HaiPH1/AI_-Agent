@@ -4,7 +4,7 @@ import time
 import pandas as pd
 import google.generativeai as genai
 
-GEMINI_API_KEY = "AIzaSyBwmWS_HauE5ToD56_uN6tZFzvM4zJ6IrE"
+GEMINI_API_KEY = "chetcom"
 
 genai.configure(api_key=GEMINI_API_KEY)
 model = genai.GenerativeModel("gemini-2.0-flash") 
